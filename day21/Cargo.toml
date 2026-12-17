@@ -1,0 +1,6 @@
+[package]
+name = "day21"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "Day 21 of rust-30-builds: Reading and writing files"

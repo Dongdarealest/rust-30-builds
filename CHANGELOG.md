@@ -3,6 +3,14 @@
 All notable changes to 30 Builds. Format follows Keep a Changelog,
 versions follow the lesson blocks.
 
+## [0.4.0] - 2026-12-17
+
+### Added
+
+- Days 21 to 25: files, config and environment, friendly errors,
+  CLI polish, with the working Toolbox core milestone.
+- Solutions for Days 21 to 25 on the `solutions` branch.
+
 ## [0.3.0] - 2026-12-17
 
 ### Added
