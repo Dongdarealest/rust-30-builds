@@ -78,6 +78,12 @@ Day 20, tested library:
 [![30 Builds Day 20](https://img.shields.io/badge/30_Builds-Day_20_tested_library-DE5D2A)](https://github.com/Dongdarealest/rust-30-builds)
 ```
 
+Day 25, Toolbox takes shape:
+
+```markdown
+[![30 Builds Day 25](https://img.shields.io/badge/30_Builds-Day_25_toolbox_takes_shape-DE5D2A)](https://github.com/Dongdarealest/rust-30-builds)
+```
+
 Day 30, Toolbox v1.0 shipped:
 
 ```markdown

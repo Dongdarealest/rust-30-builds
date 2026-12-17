@@ -60,11 +60,11 @@ Green means the day is done. One command per day, every day.
 | [Day 18: Traits: shared behavior](day18/README.md) | labels for tasks and notes | ~50 min | 🟧 Open since 2026-12-17 |
 | [Day 19: Generics without pain](day19/README.md) | a generic Stack | ~50 min | 🟧 Open since 2026-12-17 |
 | [Day 20: Milestone: a tested library](day20/README.md) | tested Toolbox library core | ~60 min | 🟧 Open since 2026-12-17 |
-| Day 21: Reading and writing files | reading and writing files | ~55 min | ⬜ Next blocks of five |
-| Day 22: Config files and environment | config files and environment | ~55 min | ⬜ Next blocks of five |
-| Day 23: Errors users can understand | errors users can understand | ~55 min | ⬜ Next blocks of five |
-| Day 24: CLI polish: help, flags, exit codes | help, flags, exit codes | ~55 min | ⬜ Next blocks of five |
-| Day 25: Milestone: the Toolbox takes shape | the toolbox takes shape | ~55 min | ⬜ Next blocks of five |
+| [Day 21: Reading and writing files](day21/README.md) | tasks saved to a text file | ~55 min | 🟧 Open since 2026-12-17 |
+| [Day 22: Config files and environment](day22/README.md) | layered config and env overrides | ~55 min | 🟧 Open since 2026-12-17 |
+| [Day 23: Errors users can understand](day23/README.md) | friendly errors, real exit codes | ~55 min | 🟧 Open since 2026-12-17 |
+| [Day 24: CLI polish: help, flags, exit codes](day24/README.md) | help, flags, exit codes | ~55 min | 🟧 Open since 2026-12-17 |
+| [Day 25: Milestone: the Toolbox takes shape](day25/README.md) | working Toolbox core, end to end | ~55 min | 🟧 Open since 2026-12-17 |
 | Day 26: Testing strategy and CI | testing strategy and ci | ~60 min | ⬜ Next blocks of five |
 | Day 27: Documentation and examples | documentation and examples | ~60 min | ⬜ Next blocks of five |
 | Day 28: Packaging and release builds | packaging and release builds | ~60 min | ⬜ Next blocks of five |
@@ -80,7 +80,7 @@ Green means the day is done. One command per day, every day.
 
 ### Progress board
 
-🟧 open now, ⬜ coming in the next block. Days 21 to 30 publish in blocks of
+🟧 open now, ⬜ coming in the next block. Days 26 to 30 publish in blocks of
 five; the roadmap below is public so you can see exactly where this goes.
 
 | | | | | |
@@ -89,7 +89,7 @@ five; the roadmap below is public so you can see exactly where this goes.
 | [🟧 06](day06/README.md) | [🟧 07](day07/README.md) | [🟧 08](day08/README.md) | [🟧 09](day09/README.md) | [🟧 10](day10/README.md) |
 | [🟧 11](day11/README.md) | [🟧 12](day12/README.md) | [🟧 13](day13/README.md) | [🟧 14](day14/README.md) | [🟧 15](day15/README.md) |
 | [🟧 16](day16/README.md) | [🟧 17](day17/README.md) | [🟧 18](day18/README.md) | [🟧 19](day19/README.md) | [🟧 20](day20/README.md) |
-| ⬜ 21 | ⬜ 22 | ⬜ 23 | ⬜ 24 | ⬜ 25 |
+| [🟧 21](day21/README.md) | [🟧 22](day22/README.md) | [🟧 23](day23/README.md) | [🟧 24](day24/README.md) | [🟧 25](day25/README.md) |
 | ⬜ 26 | ⬜ 27 | ⬜ 28 | ⬜ 29 | ⬜ 30 |
 
 ### Roadmap, 30 days
@@ -128,11 +128,11 @@ five; the roadmap below is public so you can see exactly where this goes.
 
 **Days 21 to 25: Files, config, real CLI**
 
-- [ ] Day 21: Reading and writing files, coming in the next block
-- [ ] Day 22: Config files and environment, coming in the next block
-- [ ] Day 23: Errors users can understand, coming in the next block
-- [ ] Day 24: CLI polish: help, flags, exit codes, coming in the next block
-- [ ] Day 25: Milestone: the Toolbox takes shape, coming in the next block
+- [x] [Day 21: Reading and writing files](day21/README.md), about 55 min
+- [x] [Day 22: Config files and environment](day22/README.md), about 55 min
+- [x] [Day 23: Errors users can understand](day23/README.md), about 55 min
+- [x] [Day 24: CLI polish: help, flags, exit codes](day24/README.md), about 55 min
+- [x] [Day 25: Milestone: the Toolbox takes shape](day25/README.md), about 55 min
 
 **Days 26 to 30: Polish and release**
 
