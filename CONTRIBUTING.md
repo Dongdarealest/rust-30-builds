@@ -42,3 +42,19 @@ are welcome under `translations/<lang>/`, mirroring the day structure.
 - Use the [Glossary](GLOSSARY.md) terms; propose new terms in the same PR.
 - When the source lesson changes, maintainers open an issue tagged
   `translation-stale` naming the commit, so translations never rot silently.
+
+## Contribution ladder
+
+Four rungs, each with a clear next step. Climb at your pace.
+
+1. **Learner.** Fork, finish days, post progress, ask and answer in
+   Discussions. First contribution: report one confusing sentence.
+2. **Contributor.** Fix typos, add test cases, improve hints and error
+   explanations, translate a lesson section. Small PRs merge fastest.
+3. **Reviewer.** Review lesson PRs for technical accuracy and bilingual
+   sync, triage issues, welcome new learners in Discussions.
+4. **Maintainer.** Own a lesson block or a language, run the verify gate,
+   staff support coverage, and cut releases with changelog and errata.
+
+Promotion is by sustained, kind, correct work, reviewed in public.
+No rung requires permission to start the one below it.

@@ -75,3 +75,10 @@ git merge upstream/main
 
 Your progress file and exercise solutions stay yours; new lesson blocks
 merge in from upstream.
+
+## Share card
+
+Post your milestone with the share card template:
+[`assets/share-progress-template.png`](../assets/share-progress-template.png).
+Fill in your name, day reached, and fork link. Honest numbers only:
+the card shows the day you actually finished.

@@ -1,7 +1,8 @@
 # Completion certificate
 
 Finish Day 30 with a green test suite and a shipped Toolbox v1.0, then
-share it. The certificate is a share image, not a credential: it states
+share it. The certificate is a community course completion record, a share
+image, not an accredited credential: it states
 what you built, and your fork is the proof anyone can inspect.
 
 ![Certificate template](../assets/certificate-template.png)
