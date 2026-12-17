@@ -35,6 +35,13 @@ progress is the strongest motivation this format has.
 - [ ] Day 27: Documentation and examples
 - [ ] Day 28: Packaging and release builds
 - [ ] Day 29: Publish your crate
+
+Day 15, task manager core:
+
+```markdown
+[![30 Builds Day 15](https://img.shields.io/badge/30_Builds-Day_15_task_manager_core-DE5D2A)](https://github.com/Dongdarealest/rust-30-builds)
+```
+
 - [ ] Day 30: Milestone: ship Toolbox v1.0
 
 ## Daily log

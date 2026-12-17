@@ -1,0 +1,6 @@
+[package]
+name = "day12"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "Day 12 of rust-30-builds: Methods and associated functions"
