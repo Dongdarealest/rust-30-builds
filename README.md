@@ -144,6 +144,26 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Be kind: [Code of Conduct](CODE_OF_CONDU
 
 MIT. Learn, fork, build your own Toolbox, ship it.
 
+### The 30 Builds series
+
+30 Builds is a series: one language, 30 days, one real tool at the end,
+every exercise graded by tests. Rust is the first language in the series.
+The structure, identity, and quality gates are built to be reused when the
+series grows to more languages. No dates promised; each new language ships
+when it meets the same bar as this one.
+
+### Support
+
+30 Builds is free and MIT licensed, and it stays that way. If it helped you
+ship your first Rust CLI, you can support the work behind it:
+
+- [GitHub Sponsors](https://github.com/sponsors/Dongdarealest)
+- [Ko-fi](https://ko-fi.com/dongdarealest)
+
+Support funds new lesson blocks, translations, and keeping every exercise
+tested on three operating systems. Starring the repo and sharing your
+Toolbox build help just as much.
+
 ---
 
 ## Tiếng Việt
@@ -214,3 +234,22 @@ chạy trên Linux, macOS, Windows.
 Dịch thuật, sửa lỗi chữ, bài tập hay hơn, ca kiểm mới đều được chào đón.
 Xem [CONTRIBUTING.md](CONTRIBUTING.md) và [Quy tắc ứng xử](CODE_OF_CONDUCT.md).
 Giấy phép MIT: học, fork, xây Toolbox của riêng bạn và phát hành.
+
+### Chuỗi 30 Builds
+
+30 Builds là một chuỗi: một ngôn ngữ, 30 ngày, một công cụ thật ở cuối,
+mọi bài tập được chấm bằng test. Rust là ngôn ngữ đầu tiên của chuỗi.
+Cấu trúc, nhận diện và cổng chất lượng được dựng để dùng lại khi chuỗi mở
+rộng sang ngôn ngữ khác. Không hứa ngày; ngôn ngữ mới chỉ ra khi đạt cùng
+chuẩn như repo này.
+
+### Ủng hộ
+
+30 Builds miễn phí, giấy phép MIT, và sẽ giữ như vậy. Nếu khóa học giúp bạn
+phát hành CLI Rust đầu tiên, bạn có thể ủng hộ công sức phía sau:
+
+- [GitHub Sponsors](https://github.com/sponsors/Dongdarealest)
+- [Ko-fi](https://ko-fi.com/dongdarealest)
+
+Ủng hộ nuôi các khối bài mới, bản dịch và việc giữ mọi bài tập được kiểm
+trên ba hệ điều hành. Sao repo và chia sẻ Toolbox bạn xây cũng quý như vậy.
