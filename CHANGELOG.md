@@ -1,0 +1,17 @@
+# Changelog
+
+All notable changes to 30 Builds. Format follows Keep a Changelog,
+versions follow the lesson blocks.
+
+## [0.1.0] - 2026-12-17
+
+### Added
+
+- Day 0 front door: install, verify, first run in 5 minutes.
+- Days 1 to 10: foundations, basic CLI, ownership, borrowing, strings,
+  lifetimes, with two Toolbox milestones.
+- Bilingual lessons, English and Vietnamese, with two hint tiers,
+  grading criteria, and common error sections.
+- Solutions on the `solutions` branch.
+- CI on Linux, macOS, Windows; one-command local verify.
+- Devcontainer for Codespaces, glossary, Decode the Rust Error.

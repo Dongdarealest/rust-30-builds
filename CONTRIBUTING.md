@@ -1,0 +1,31 @@
+# Contributing
+
+Thanks for making 30 Builds better. Small, focused pull requests merge fastest.
+
+## Ways to help
+
+- Fix a typo or unclear sentence, English or Vietnamese.
+- Add a test case to an exercise, especially boundary and edge cases.
+- Improve a hint, an error explanation, or the glossary.
+- Translate a lesson section. Keep English and Vietnamese in sync.
+- Report a bug with the issue templates.
+
+## Ground rules
+
+- Every code snippet must compile. Run `python3 scripts/verify.py` before
+  opening a pull request; CI runs the same checks on three operating systems.
+- Exercises stay `todo!()` on `main`; solutions belong on the `solutions`
+  branch only.
+- Each lesson keeps its structure: goal, idea, contrast table, Toolbox step,
+  grading criteria, stuck section, two hint tiers, read more.
+- No copied text from The Rust Book or other courses. Link to them instead.
+- Be kind. The [Code of Conduct](CODE_OF_CONDUCT.md) applies everywhere.
+
+## Lesson checklist for new days
+
+- [ ] 3 to 5 exercises, each with at least 3 test cases
+- [ ] Runnable examples covered by tests
+- [ ] Grading criteria, common errors, two hint tiers
+- [ ] Read more links to official docs
+- [ ] English and Vietnamese both complete
+- [ ] `python3 scripts/verify.py` green
