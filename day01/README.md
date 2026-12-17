@@ -34,6 +34,25 @@ Rust variables are immutable by default. `let x = 5;` cannot be reassigned; `let
 
 Toolbox step: the `greet` command logic, formatting a greeting you will reuse in the final CLI.
 
+### Fix the compiler
+
+Rustlings style: this snippet does not compile. Find why before opening
+the fix. Error family: immutable variable.
+
+```rust
+let score = 10;
+score = 20;
+```
+
+<details><summary>The fix</summary>
+
+```rust
+let mut score = 10;
+score = 20;
+```
+
+</details>
+
 ### Grading criteria
 
 - All three exercise tests pass with `cargo test -p day01 -- --ignored`.

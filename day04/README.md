@@ -34,6 +34,23 @@ same command until it is green. That green run is the day complete.
 
 Toolbox step: argument parsing the final CLI will use for every command.
 
+### Fix the compiler
+
+Rustlings style: this snippet does not compile. Find why before opening
+the fix. Error family: unwrap on bad input.
+
+```rust
+let n: i32 = text.parse().unwrap();
+```
+
+<details><summary>The fix</summary>
+
+```rust
+let n: Option<i32> = text.parse().ok();
+```
+
+</details>
+
 ### Grading criteria
 
 - All three exercise tests pass with `cargo test -p day04 -- --ignored`.

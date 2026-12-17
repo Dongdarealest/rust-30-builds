@@ -34,6 +34,23 @@ Rust numbers carry their size: `i32`, `u64`, `f64`. Mixing them needs an explici
 
 Toolbox step: reading statistics, min, max, and average for sensor-style input.
 
+### Fix the compiler
+
+Rustlings style: this snippet does not compile. Find why before opening
+the fix. Error family: integer divided by usize.
+
+```rust
+let avg = sum / values.len();
+```
+
+<details><summary>The fix</summary>
+
+```rust
+let avg = sum as f64 / values.len() as f64;
+```
+
+</details>
+
 ### Grading criteria
 
 - All three exercise tests pass with `cargo test -p day03 -- --ignored`.

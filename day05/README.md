@@ -34,6 +34,28 @@ same command until it is green. That green run is the day complete.
 
 Toolbox milestone 1: `calc "3 + 4"` works end to end. Tag this point in your fork.
 
+### Fix the compiler
+
+Rustlings style: this snippet does not compile. Find why before opening
+the fix. Error family: non-exhaustive match.
+
+```rust
+match op {
+    "+" => a + b,
+}
+```
+
+<details><summary>The fix</summary>
+
+```rust
+match op {
+    "+" => a + b,
+    _ => 0.0,
+}
+```
+
+</details>
+
 ### Grading criteria
 
 - All three exercise tests pass with `cargo test -p day05 -- --ignored`.

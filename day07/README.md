@@ -34,6 +34,27 @@ same command until it is green. That green run is the day complete.
 
 Toolbox step: commands that inspect and edit text in place, no needless copies.
 
+### Fix the compiler
+
+Rustlings style: this snippet does not compile. Find why before opening
+the fix. Error family: mutable borrow while reading.
+
+```rust
+let r = &text;
+text.push_str("!");
+println!("{r}");
+```
+
+<details><summary>The fix</summary>
+
+```rust
+text.push_str("!");
+let r = &text;
+println!("{r}");
+```
+
+</details>
+
 ### Grading criteria
 
 - All three exercise tests pass with `cargo test -p day07 -- --ignored`.

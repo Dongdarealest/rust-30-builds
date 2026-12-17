@@ -36,6 +36,41 @@ Red at first is correct: exercises start as `todo!()`. Implement them in
 `day01/src/lib.rs`, remove each `#[ignore]`, rerun the same command.
 Green means the day is done. One command per day, every day.
 
+## The 30 days at a glance
+
+| Day | You build | Time | Status |
+|---|---|---|---|
+| [Day 1: Hello, Cargo: variables and types](day01/README.md) | greet command | ~35 min | 🟧 Open since 2026-12-17 |
+| [Day 2: Functions, expressions, and control flow](day02/README.md) | temperature converter | ~40 min | 🟧 Open since 2026-12-17 |
+| [Day 3: Numbers, tuples, arrays, and slices](day03/README.md) | reading statistics | ~45 min | 🟧 Open since 2026-12-17 |
+| [Day 4: Command line input and parsing](day04/README.md) | argument parser | ~40 min | 🟧 Open since 2026-12-17 |
+| [Day 5: Milestone: a working CLI calculator](day05/README.md) | CLI calculator | ~50 min | 🟧 Open since 2026-12-17 |
+| [Day 6: Ownership: move, copy, clone](day06/README.md) | text transforms | ~45 min | 🟧 Open since 2026-12-17 |
+| [Day 7: Borrowing and references](day07/README.md) | in-place editing | ~45 min | 🟧 Open since 2026-12-17 |
+| [Day 8: String, &str, and slices of text](day08/README.md) | slugify command | ~50 min | 🟧 Open since 2026-12-17 |
+| [Day 9: Lifetimes without fear](day09/README.md) | zero-copy pickers | ~45 min | 🟧 Open since 2026-12-17 |
+| [Day 10: Milestone: the text Toolbox](day10/README.md) | text Toolbox commands | ~55 min | 🟧 Open since 2026-12-17 |
+| Day 11: Structs: your own types | your own types | ~45 min | ⬜ Next blocks of five |
+| Day 12: Methods and associated functions | methods and associated functions | ~45 min | ⬜ Next blocks of five |
+| Day 13: Enums and pattern matching | enums and pattern matching | ~45 min | ⬜ Next blocks of five |
+| Day 14: Option and Result in depth | option and result in depth | ~45 min | ⬜ Next blocks of five |
+| Day 15: Milestone: a task manager core | a task manager core | ~45 min | ⬜ Next blocks of five |
+| Day 16: Vec, HashMap, and iterators | vec, hashmap, and iterators | ~50 min | ⬜ Next blocks of five |
+| Day 17: Modules and project layout | modules and project layout | ~50 min | ⬜ Next blocks of five |
+| Day 18: Traits: shared behavior | shared behavior | ~50 min | ⬜ Next blocks of five |
+| Day 19: Generics without pain | generics without pain | ~50 min | ⬜ Next blocks of five |
+| Day 20: Milestone: a tested library | a tested library | ~50 min | ⬜ Next blocks of five |
+| Day 21: Reading and writing files | reading and writing files | ~55 min | ⬜ Next blocks of five |
+| Day 22: Config files and environment | config files and environment | ~55 min | ⬜ Next blocks of five |
+| Day 23: Errors users can understand | errors users can understand | ~55 min | ⬜ Next blocks of five |
+| Day 24: CLI polish: help, flags, exit codes | help, flags, exit codes | ~55 min | ⬜ Next blocks of five |
+| Day 25: Milestone: the Toolbox takes shape | the toolbox takes shape | ~55 min | ⬜ Next blocks of five |
+| Day 26: Testing strategy and CI | testing strategy and ci | ~60 min | ⬜ Next blocks of five |
+| Day 27: Documentation and examples | documentation and examples | ~60 min | ⬜ Next blocks of five |
+| Day 28: Packaging and release builds | packaging and release builds | ~60 min | ⬜ Next blocks of five |
+| Day 29: Publish your crate | publish your crate | ~60 min | ⬜ Next blocks of five |
+| Day 30: Milestone: ship Toolbox v1.0 | ship toolbox v1.0 | ~60 min | ⬜ Next blocks of five |
+
 ### Who this is for
 
 - You write Python or JavaScript and want Rust without relearning programming.
@@ -109,6 +144,25 @@ five; the roadmap below is public so you can see exactly where this goes.
 
 Tick days off in your fork: each checkbox above is your progress tracker.
 
+### Fork to learn
+
+Forking is the intended way to take this course. Your fork is your
+workspace, your progress record, and proof of work on your profile.
+
+1. Fork this repo, then clone your fork.
+2. Work day by day in your fork. Tick the roadmap checkboxes and log each
+   day in [`progress/`](progress/README.md).
+3. When new days open here, update your fork:
+
+```bash
+git remote add upstream https://github.com/Dongdarealest/rust-30-builds.git
+git fetch upstream
+git merge upstream/main
+```
+
+4. Finished a milestone? Paste its badge into your profile README, see
+   [`progress/README.md`](progress/README.md) for ready-made badges.
+
 ### How each day works
 
 - Goal, the idea, and a Python/JS contrast table.
@@ -158,7 +212,6 @@ when it meets the same bar as this one.
 ship your first Rust CLI, you can support the work behind it:
 
 - [GitHub Sponsors](https://github.com/sponsors/Dongdarealest)
-- [Ko-fi](https://ko-fi.com/dongdarealest)
 
 Support funds new lesson blocks, translations, and keeping every exercise
 tested on three operating systems. Starring the repo and sharing your
@@ -249,7 +302,6 @@ chuẩn như repo này.
 phát hành CLI Rust đầu tiên, bạn có thể ủng hộ công sức phía sau:
 
 - [GitHub Sponsors](https://github.com/sponsors/Dongdarealest)
-- [Ko-fi](https://ko-fi.com/dongdarealest)
 
 Ủng hộ nuôi các khối bài mới, bản dịch và việc giữ mọi bài tập được kiểm
 trên ba hệ điều hành. Sao repo và chia sẻ Toolbox bạn xây cũng quý như vậy.

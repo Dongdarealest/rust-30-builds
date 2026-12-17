@@ -34,6 +34,27 @@ In Rust, `if` is an expression: `let label = if hot { "hot" } else { "cool" };`.
 
 Toolbox step: a temperature converter, the first numeric command of the Toolbox.
 
+### Fix the compiler
+
+Rustlings style: this snippet does not compile. Find why before opening
+the fix. Error family: semicolon kills the return value.
+
+```rust
+fn double(x: i32) -> i32 {
+    x * 2;
+}
+```
+
+<details><summary>The fix</summary>
+
+```rust
+fn double(x: i32) -> i32 {
+    x * 2
+}
+```
+
+</details>
+
 ### Grading criteria
 
 - All three exercise tests pass with `cargo test -p day02 -- --ignored`.

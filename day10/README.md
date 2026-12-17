@@ -34,6 +34,27 @@ Real Rust code borrows by default, owns when it must, and clones with a reason. 
 
 Toolbox milestone 2: `slug`, `words`, and `longest` text commands, ready to merge into the CLI.
 
+### Fix the compiler
+
+Rustlings style: this snippet does not compile. Find why before opening
+the fix. Error family: moved String where a borrow was enough.
+
+```rust
+let name = String::from("toolbox");
+let slug = slug_command(name);
+println!("{name}");
+```
+
+<details><summary>The fix</summary>
+
+```rust
+let name = String::from("toolbox");
+let slug = slug_command(&name);
+println!("{name} {slug}");
+```
+
+</details>
+
 ### Grading criteria
 
 - All three exercise tests pass with `cargo test -p day10 -- --ignored`.

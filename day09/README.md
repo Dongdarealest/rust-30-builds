@@ -34,6 +34,23 @@ A lifetime `'a` names how long a reference must stay valid. Most of the time the
 
 Toolbox step: pickers that return borrowed text with zero copying.
 
+### Fix the compiler
+
+Rustlings style: this snippet does not compile. Find why before opening
+the fix. Error family: missing lifetime specifier.
+
+```rust
+fn pick(a: &str, b: &str) -> &str {
+```
+
+<details><summary>The fix</summary>
+
+```rust
+fn pick<'a>(a: &'a str, b: &'a str) -> &'a str {
+```
+
+</details>
+
 ### Grading criteria
 
 - All three exercise tests pass with `cargo test -p day09 -- --ignored`.

@@ -29,3 +29,16 @@ Thanks for making 30 Builds better. Small, focused pull requests merge fastest.
 - [ ] Read more links to official docs
 - [ ] English and Vietnamese both complete
 - [ ] `python3 scripts/verify.py` green
+
+## Translation process
+
+English and Vietnamese ship together in every lesson file. New languages
+are welcome under `translations/<lang>/`, mirroring the day structure.
+
+- Record the source version at the top of each translated file:
+  `Translated from commit <sha> on <date>.`
+- Translate the whole lesson, including hints and error sections.
+  Keep code, commands, and test names unchanged.
+- Use the [Glossary](GLOSSARY.md) terms; propose new terms in the same PR.
+- When the source lesson changes, maintainers open an issue tagged
+  `translation-stale` naming the commit, so translations never rot silently.

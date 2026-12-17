@@ -34,6 +34,27 @@ Assigning a `String` moves it: the old variable can no longer be used. Numbers a
 
 Toolbox step: text commands that take ownership and hand back a new string.
 
+### Fix the compiler
+
+Rustlings style: this snippet does not compile. Find why before opening
+the fix. Error family: borrow of moved value.
+
+```rust
+let a = String::from("rust");
+let b = a;
+println!("{a}");
+```
+
+<details><summary>The fix</summary>
+
+```rust
+let a = String::from("rust");
+let b = a.clone();
+println!("{a} {b}");
+```
+
+</details>
+
 ### Grading criteria
 
 - All three exercise tests pass with `cargo test -p day06 -- --ignored`.

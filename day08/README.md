@@ -34,6 +34,28 @@ same command until it is green. That green run is the day complete.
 
 Toolbox step: `slugify` and text inspection commands for the final CLI.
 
+### Fix the compiler
+
+Rustlings style: this snippet does not compile. Find why before opening
+the fix. Error family: reference to local variable.
+
+```rust
+fn first(text: &str) -> &str {
+    let owned = text.to_string();
+    &owned[..1]
+}
+```
+
+<details><summary>The fix</summary>
+
+```rust
+fn first(text: &str) -> &str {
+    &text[..1]
+}
+```
+
+</details>
+
 ### Grading criteria
 
 - All three exercise tests pass with `cargo test -p day08 -- --ignored`.
