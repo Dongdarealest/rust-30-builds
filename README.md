@@ -55,11 +55,11 @@ Green means the day is done. One command per day, every day.
 | [Day 13: Enums and pattern matching](day13/README.md) | enums and pattern matching | ~50 min | 🟧 Open since 2026-12-17 |
 | [Day 14: Option and Result in depth](day14/README.md) | option and result in depth | ~50 min | 🟧 Open since 2026-12-17 |
 | [Day 15: Milestone: a task manager core](day15/README.md) | a task manager core | ~60 min | 🟧 Open since 2026-12-17 |
-| Day 16: Vec, HashMap, and iterators | vec, hashmap, and iterators | ~50 min | ⬜ Next blocks of five |
-| Day 17: Modules and project layout | modules and project layout | ~50 min | ⬜ Next blocks of five |
-| Day 18: Traits: shared behavior | shared behavior | ~50 min | ⬜ Next blocks of five |
-| Day 19: Generics without pain | generics without pain | ~50 min | ⬜ Next blocks of five |
-| Day 20: Milestone: a tested library | a tested library | ~50 min | ⬜ Next blocks of five |
+| [Day 16: Vec, HashMap, and iterators](day16/README.md) | tag counting with HashMap | ~50 min | 🟧 Open since 2026-12-17 |
+| [Day 17: Modules and project layout](day17/README.md) | text and stats modules | ~50 min | 🟧 Open since 2026-12-17 |
+| [Day 18: Traits: shared behavior](day18/README.md) | labels for tasks and notes | ~50 min | 🟧 Open since 2026-12-17 |
+| [Day 19: Generics without pain](day19/README.md) | a generic Stack | ~50 min | 🟧 Open since 2026-12-17 |
+| [Day 20: Milestone: a tested library](day20/README.md) | tested Toolbox library core | ~60 min | 🟧 Open since 2026-12-17 |
 | Day 21: Reading and writing files | reading and writing files | ~55 min | ⬜ Next blocks of five |
 | Day 22: Config files and environment | config files and environment | ~55 min | ⬜ Next blocks of five |
 | Day 23: Errors users can understand | errors users can understand | ~55 min | ⬜ Next blocks of five |
@@ -80,7 +80,7 @@ Green means the day is done. One command per day, every day.
 
 ### Progress board
 
-🟧 open now, ⬜ coming in the next block. Days 16 to 30 publish in blocks of
+🟧 open now, ⬜ coming in the next block. Days 21 to 30 publish in blocks of
 five; the roadmap below is public so you can see exactly where this goes.
 
 | | | | | |
@@ -88,7 +88,7 @@ five; the roadmap below is public so you can see exactly where this goes.
 | [🟧 01](day01/README.md) | [🟧 02](day02/README.md) | [🟧 03](day03/README.md) | [🟧 04](day04/README.md) | [🟧 05](day05/README.md) |
 | [🟧 06](day06/README.md) | [🟧 07](day07/README.md) | [🟧 08](day08/README.md) | [🟧 09](day09/README.md) | [🟧 10](day10/README.md) |
 | [🟧 11](day11/README.md) | [🟧 12](day12/README.md) | [🟧 13](day13/README.md) | [🟧 14](day14/README.md) | [🟧 15](day15/README.md) |
-| ⬜ 16 | ⬜ 17 | ⬜ 18 | ⬜ 19 | ⬜ 20 |
+| [🟧 16](day16/README.md) | [🟧 17](day17/README.md) | [🟧 18](day18/README.md) | [🟧 19](day19/README.md) | [🟧 20](day20/README.md) |
 | ⬜ 21 | ⬜ 22 | ⬜ 23 | ⬜ 24 | ⬜ 25 |
 | ⬜ 26 | ⬜ 27 | ⬜ 28 | ⬜ 29 | ⬜ 30 |
 
@@ -120,11 +120,11 @@ five; the roadmap below is public so you can see exactly where this goes.
 
 **Days 16 to 20: Collections, modules, testing**
 
-- [ ] Day 16: Vec, HashMap, and iterators, coming in the next block
-- [ ] Day 17: Modules and project layout, coming in the next block
-- [ ] Day 18: Traits: shared behavior, coming in the next block
-- [ ] Day 19: Generics without pain, coming in the next block
-- [ ] Day 20: Milestone: a tested library, coming in the next block
+- [x] [Day 16: Vec, HashMap, and iterators](day16/README.md), about 50 min
+- [x] [Day 17: Modules and project layout](day17/README.md), about 50 min
+- [x] [Day 18: Traits: shared behavior](day18/README.md), about 50 min
+- [x] [Day 19: Generics without pain](day19/README.md), about 50 min
+- [x] [Day 20: Milestone: a tested library](day20/README.md), about 60 min
 
 **Days 21 to 25: Files, config, real CLI**
 

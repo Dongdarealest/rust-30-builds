@@ -122,9 +122,6 @@ mod tests {
     #[test]
     fn complete_missing_is_an_error() {
         let mut list = sample();
-        assert_eq!(
-            list.complete("nope"),
-            Err("no such task: nope".to_string())
-        );
+        assert_eq!(list.complete("nope"), Err("no such task: nope".to_string()));
     }
 }
