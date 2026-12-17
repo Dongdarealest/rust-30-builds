@@ -1,0 +1,307 @@
+<p align="center">
+  <img src="assets/banner.png" alt="30 Builds: Build 1 real Rust CLI in 30 days. Tested by Cargo." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Dongdarealest/rust-30-builds/actions/workflows/ci.yml"><img src="https://github.com/Dongdarealest/rust-30-builds/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-DE5D2A.svg" alt="License: MIT"></a>
+  <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=Dongdarealest/rust-30-builds"><img src="https://github.com/codespaces/badge.svg" alt="Open in GitHub Codespaces"></a>
+</p>
+
+# 30 Builds
+
+**Build 1 real Rust CLI in 30 days. Tested by Cargo.**
+
+A 30 days of Rust course for people who already know Python or JavaScript.
+Every day you build one runnable thing, Cargo tests grade it, and the pieces
+accumulate into a real command line tool: the Toolbox.
+
+[English](#english) · [Tiếng Việt](#tiếng-việt)
+
+## English
+
+### Start here, 5 minutes
+
+1. New here? Read [Day 0](day00/README.md): install Rust, verify, first run.
+2. Or skip installing: click the Codespaces badge above, everything is ready.
+3. Clone and run Day 1:
+
+```bash
+git clone https://github.com/Dongdarealest/rust-30-builds.git
+cd rust-30-builds
+cargo test -p day01 -- --ignored
+```
+
+Red at first is correct: exercises start as `todo!()`. Implement them in
+`day01/src/lib.rs`, remove each `#[ignore]`, rerun the same command.
+Green means the day is done. One command per day, every day.
+
+## The 30 days at a glance
+
+| Day | You build | Time | Status |
+|---|---|---|---|
+| [Day 1: Hello, Cargo: variables and types](day01/README.md) | greet command | ~35 min | 🟧 Open since 2026-12-17 |
+| [Day 2: Functions, expressions, and control flow](day02/README.md) | temperature converter | ~40 min | 🟧 Open since 2026-12-17 |
+| [Day 3: Numbers, tuples, arrays, and slices](day03/README.md) | reading statistics | ~45 min | 🟧 Open since 2026-12-17 |
+| [Day 4: Command line input and parsing](day04/README.md) | argument parser | ~40 min | 🟧 Open since 2026-12-17 |
+| [Day 5: Milestone: a working CLI calculator](day05/README.md) | CLI calculator | ~50 min | 🟧 Open since 2026-12-17 |
+| [Day 6: Ownership: move, copy, clone](day06/README.md) | text transforms | ~45 min | 🟧 Open since 2026-12-17 |
+| [Day 7: Borrowing and references](day07/README.md) | in-place editing | ~45 min | 🟧 Open since 2026-12-17 |
+| [Day 8: String, &str, and slices of text](day08/README.md) | slugify command | ~50 min | 🟧 Open since 2026-12-17 |
+| [Day 9: Lifetimes without fear](day09/README.md) | zero-copy pickers | ~45 min | 🟧 Open since 2026-12-17 |
+| [Day 10: Milestone: the text Toolbox](day10/README.md) | text Toolbox commands | ~55 min | 🟧 Open since 2026-12-17 |
+| Day 11: Structs: your own types | your own types | ~45 min | ⬜ Next blocks of five |
+| Day 12: Methods and associated functions | methods and associated functions | ~45 min | ⬜ Next blocks of five |
+| Day 13: Enums and pattern matching | enums and pattern matching | ~45 min | ⬜ Next blocks of five |
+| Day 14: Option and Result in depth | option and result in depth | ~45 min | ⬜ Next blocks of five |
+| Day 15: Milestone: a task manager core | a task manager core | ~45 min | ⬜ Next blocks of five |
+| Day 16: Vec, HashMap, and iterators | vec, hashmap, and iterators | ~50 min | ⬜ Next blocks of five |
+| Day 17: Modules and project layout | modules and project layout | ~50 min | ⬜ Next blocks of five |
+| Day 18: Traits: shared behavior | shared behavior | ~50 min | ⬜ Next blocks of five |
+| Day 19: Generics without pain | generics without pain | ~50 min | ⬜ Next blocks of five |
+| Day 20: Milestone: a tested library | a tested library | ~50 min | ⬜ Next blocks of five |
+| Day 21: Reading and writing files | reading and writing files | ~55 min | ⬜ Next blocks of five |
+| Day 22: Config files and environment | config files and environment | ~55 min | ⬜ Next blocks of five |
+| Day 23: Errors users can understand | errors users can understand | ~55 min | ⬜ Next blocks of five |
+| Day 24: CLI polish: help, flags, exit codes | help, flags, exit codes | ~55 min | ⬜ Next blocks of five |
+| Day 25: Milestone: the Toolbox takes shape | the toolbox takes shape | ~55 min | ⬜ Next blocks of five |
+| Day 26: Testing strategy and CI | testing strategy and ci | ~60 min | ⬜ Next blocks of five |
+| Day 27: Documentation and examples | documentation and examples | ~60 min | ⬜ Next blocks of five |
+| Day 28: Packaging and release builds | packaging and release builds | ~60 min | ⬜ Next blocks of five |
+| Day 29: Publish your crate | publish your crate | ~60 min | ⬜ Next blocks of five |
+| Day 30: Milestone: ship Toolbox v1.0 | ship toolbox v1.0 | ~60 min | ⬜ Next blocks of five |
+
+### Who this is for
+
+- You write Python or JavaScript and want Rust without relearning programming.
+- You learn by building: one runnable piece a day, tested by Cargo.
+- Complete beginners: start at [Day 0](day00/README.md), it routes you to a
+  short refresher first, then Day 1 assumes basic variables, functions, loops.
+
+### Progress board
+
+🟧 open now, ⬜ coming in the next block. Days 11 to 30 publish in blocks of
+five; the roadmap below is public so you can see exactly where this goes.
+
+| | | | | |
+|---|---|---|---|---|
+| [🟧 01](day01/README.md) | [🟧 02](day02/README.md) | [🟧 03](day03/README.md) | [🟧 04](day04/README.md) | [🟧 05](day05/README.md) |
+| [🟧 06](day06/README.md) | [🟧 07](day07/README.md) | [🟧 08](day08/README.md) | [🟧 09](day09/README.md) | [🟧 10](day10/README.md) |
+| ⬜ 11 | ⬜ 12 | ⬜ 13 | ⬜ 14 | ⬜ 15 |
+| ⬜ 16 | ⬜ 17 | ⬜ 18 | ⬜ 19 | ⬜ 20 |
+| ⬜ 21 | ⬜ 22 | ⬜ 23 | ⬜ 24 | ⬜ 25 |
+| ⬜ 26 | ⬜ 27 | ⬜ 28 | ⬜ 29 | ⬜ 30 |
+
+### Roadmap, 30 days
+
+**Days 1 to 5: Foundations and basic CLI**
+
+- [x] [Day 1: Hello, Cargo: variables and types](day01/README.md), about 35 min
+- [x] [Day 2: Functions, expressions, and control flow](day02/README.md), about 40 min
+- [x] [Day 3: Numbers, tuples, arrays, and slices](day03/README.md), about 45 min
+- [x] [Day 4: Command line input and parsing](day04/README.md), about 40 min
+- [x] [Day 5: Milestone: a working CLI calculator](day05/README.md), about 50 min
+
+**Days 6 to 10: Ownership, borrowing, strings**
+
+- [x] [Day 6: Ownership: move, copy, clone](day06/README.md), about 45 min
+- [x] [Day 7: Borrowing and references](day07/README.md), about 45 min
+- [x] [Day 8: String, &str, and slices of text](day08/README.md), about 50 min
+- [x] [Day 9: Lifetimes without fear](day09/README.md), about 45 min
+- [x] [Day 10: Milestone: the text Toolbox](day10/README.md), about 55 min
+
+**Days 11 to 15: Structs, enums, error handling**
+
+- [ ] Day 11: Structs: your own types, coming in the next block
+- [ ] Day 12: Methods and associated functions, coming in the next block
+- [ ] Day 13: Enums and pattern matching, coming in the next block
+- [ ] Day 14: Option and Result in depth, coming in the next block
+- [ ] Day 15: Milestone: a task manager core, coming in the next block
+
+**Days 16 to 20: Collections, modules, testing**
+
+- [ ] Day 16: Vec, HashMap, and iterators, coming in the next block
+- [ ] Day 17: Modules and project layout, coming in the next block
+- [ ] Day 18: Traits: shared behavior, coming in the next block
+- [ ] Day 19: Generics without pain, coming in the next block
+- [ ] Day 20: Milestone: a tested library, coming in the next block
+
+**Days 21 to 25: Files, config, real CLI**
+
+- [ ] Day 21: Reading and writing files, coming in the next block
+- [ ] Day 22: Config files and environment, coming in the next block
+- [ ] Day 23: Errors users can understand, coming in the next block
+- [ ] Day 24: CLI polish: help, flags, exit codes, coming in the next block
+- [ ] Day 25: Milestone: the Toolbox takes shape, coming in the next block
+
+**Days 26 to 30: Polish and release**
+
+- [ ] Day 26: Testing strategy and CI, coming in the next block
+- [ ] Day 27: Documentation and examples, coming in the next block
+- [ ] Day 28: Packaging and release builds, coming in the next block
+- [ ] Day 29: Publish your crate, coming in the next block
+- [ ] Day 30: Milestone: ship Toolbox v1.0, coming in the next block
+
+Tick days off in your fork: each checkbox above is your progress tracker.
+
+### Fork to learn
+
+Forking is the intended way to take this course. Your fork is your
+workspace, your progress record, and proof of work on your profile.
+
+1. Fork this repo, then clone your fork.
+2. Work day by day in your fork. Tick the roadmap checkboxes and log each
+   day in [`progress/`](progress/README.md).
+3. When new days open here, update your fork:
+
+```bash
+git remote add upstream https://github.com/Dongdarealest/rust-30-builds.git
+git fetch upstream
+git merge upstream/main
+```
+
+4. Finished a milestone? Paste its badge into your profile README, see
+   [`progress/README.md`](progress/README.md) for ready-made badges.
+
+### How each day works
+
+- Goal, the idea, and a Python/JS contrast table.
+- Runnable examples in `src/lib.rs`, covered by tests.
+- Three exercises, each graded by at least three test cases.
+- Grading criteria, a "Stuck here?" section, two hint tiers.
+- Full solutions on the [`solutions`](https://github.com/Dongdarealest/rust-30-builds/tree/solutions)
+  branch. Try first, peek after both hints.
+- Time estimate per day, reading plus exercises.
+
+### Verify everything, one command
+
+```bash
+python3 scripts/verify.py
+```
+
+Runs formatting, clippy, the full test suite, and lesson structure checks,
+exactly what CI runs on Linux, macOS, and Windows.
+
+### Help
+
+- Stuck on a lesson: [Discussions](https://github.com/Dongdarealest/rust-30-builds/discussions), Help category, tag the day.
+- Found a bug in the course: open an issue, templates guide you.
+- Compiler error you cannot read: [Decode the Rust Error](docs/decode-the-rust-error.md).
+- Terms in two languages: [Glossary](GLOSSARY.md). Corrections: [Errata](ERRATA.md).
+
+### Contributing
+
+Translations, typo fixes, better exercises, and new test cases are welcome.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Be kind: [Code of Conduct](CODE_OF_CONDUCT.md).
+
+### License
+
+MIT. Learn, fork, build your own Toolbox, ship it.
+
+### The 30 Builds series
+
+30 Builds is a series: one language, 30 days, one real tool at the end,
+every exercise graded by tests. Rust is the first language in the series.
+The structure, identity, and quality gates are built to be reused when the
+series grows to more languages. No dates promised; each new language ships
+when it meets the same bar as this one.
+
+### Support
+
+30 Builds is free and MIT licensed, and it stays that way. If it helped you
+ship your first Rust CLI, you can support the work behind it:
+
+- [GitHub Sponsors](https://github.com/sponsors/Dongdarealest)
+
+Support funds new lesson blocks, translations, and keeping every exercise
+tested on three operating systems. Starring the repo and sharing your
+Toolbox build help just as much.
+
+---
+
+## Tiếng Việt
+
+**30 ngày xây một CLI Rust thật. Cargo chấm điểm.**
+
+Khóa 30 ngày học Rust cho người đã biết Python hoặc JavaScript. Mỗi ngày làm
+một thứ chạy được, Cargo test chấm, các mảnh tích lũy thành công cụ dòng
+lệnh thật tên là Toolbox.
+
+### Bắt đầu trong 5 phút
+
+1. Mới tới? Đọc [Day 0](day00/README.md): cài Rust, kiểm tra, chạy lần đầu.
+2. Hoặc khỏi cài: bấm huy hiệu Codespaces ở đầu trang, mọi thứ sẵn sàng.
+3. Clone và chạy Day 1:
+
+```bash
+git clone https://github.com/Dongdarealest/rust-30-builds.git
+cd rust-30-builds
+cargo test -p day01 -- --ignored
+```
+
+Đỏ lúc đầu là đúng: bài tập bắt đầu dạng `todo!()`. Viết code trong
+`day01/src/lib.rs`, gỡ từng `#[ignore]`, chạy lại cùng lệnh. Xanh là xong
+ngày. Mỗi ngày một lệnh duy nhất.
+
+### Dành cho ai
+
+- Bạn viết Python hoặc JavaScript, muốn học Rust không học lại lập trình.
+- Bạn học bằng cách làm: mỗi ngày một mảnh chạy được, Cargo chấm.
+- Người mới hoàn toàn: bắt đầu ở [Day 0](day00/README.md), có đường ôn
+  nhanh trước, Day 1 giả định bạn biết biến, hàm, vòng lặp cơ bản.
+
+### Bảng tiến độ
+
+🟧 đã mở, ⬜ sắp ra theo khối 5 ngày. Lộ trình đầy đủ ở phần English phía
+trên, mỗi ô vuông là một ngày, bấm vào học ngay. Đánh dấu ngày đã xong
+bằng hộp kiểm trong fork của bạn.
+
+### Mỗi ngày học thế nào
+
+- Mục tiêu, ý chính, bảng đối chiếu Python/JS.
+- Ví dụ chạy được trong `src/lib.rs`, có test phủ.
+- Ba bài tập, mỗi bài ít nhất ba ca kiểm chấm.
+- Tiêu chí chấm, mục Kẹt ở đây, gợi ý hai tầng.
+- Đáp án đầy đủ ở nhánh [`solutions`](https://github.com/Dongdarealest/rust-30-builds/tree/solutions).
+  Tự làm trước, xem sau khi đã qua hai tầng gợi ý.
+- Thời lượng ước tính từng ngày, gồm đọc và làm bài.
+
+### Kiểm chứng một lệnh
+
+```bash
+python3 scripts/verify.py
+```
+
+Chạy định dạng, clippy, toàn bộ test và kiểm cấu trúc bài, đúng như CI
+chạy trên Linux, macOS, Windows.
+
+### Cần giúp
+
+- Kẹt bài: [Discussions](https://github.com/Dongdarealest/rust-30-builds/discussions), mục Help, gắn nhãn ngày.
+- Lỗi của khóa học: mở issue, mẫu có sẵn hướng dẫn.
+- Lỗi biên dịch khó đọc: [Decode the Rust Error](docs/decode-the-rust-error.md).
+- Thuật ngữ song ngữ: [Glossary](GLOSSARY.md). Đính chính: [Errata](ERRATA.md).
+
+### Đóng góp và giấy phép
+
+Dịch thuật, sửa lỗi chữ, bài tập hay hơn, ca kiểm mới đều được chào đón.
+Xem [CONTRIBUTING.md](CONTRIBUTING.md) và [Quy tắc ứng xử](CODE_OF_CONDUCT.md).
+Giấy phép MIT: học, fork, xây Toolbox của riêng bạn và phát hành.
+
+### Chuỗi 30 Builds
+
+30 Builds là một chuỗi: một ngôn ngữ, 30 ngày, một công cụ thật ở cuối,
+mọi bài tập được chấm bằng test. Rust là ngôn ngữ đầu tiên của chuỗi.
+Cấu trúc, nhận diện và cổng chất lượng được dựng để dùng lại khi chuỗi mở
+rộng sang ngôn ngữ khác. Không hứa ngày; ngôn ngữ mới chỉ ra khi đạt cùng
+chuẩn như repo này.
+
+### Ủng hộ
+
+30 Builds miễn phí, giấy phép MIT, và sẽ giữ như vậy. Nếu khóa học giúp bạn
+phát hành CLI Rust đầu tiên, bạn có thể ủng hộ công sức phía sau:
+
+- [GitHub Sponsors](https://github.com/sponsors/Dongdarealest)
+
+Ủng hộ nuôi các khối bài mới, bản dịch và việc giữ mọi bài tập được kiểm
+trên ba hệ điều hành. Sao repo và chia sẻ Toolbox bạn xây cũng quý như vậy.
