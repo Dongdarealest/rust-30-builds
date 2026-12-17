@@ -1,0 +1,6 @@
+[package]
+name = "day14"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "Day 14 of rust-30-builds: Option and Result in depth"

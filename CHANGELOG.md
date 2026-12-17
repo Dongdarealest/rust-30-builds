@@ -3,6 +3,14 @@
 All notable changes to 30 Builds. Format follows Keep a Changelog,
 versions follow the lesson blocks.
 
+## [0.2.0] - 2026-12-17
+
+### Added
+
+- Days 11 to 15: structs, methods, enums and pattern matching,
+  Option and Result, with the task manager core milestone.
+- Solutions for Days 11 to 15 on the `solutions` branch.
+
 ## [0.1.0] - 2026-12-17
 
 ### Added

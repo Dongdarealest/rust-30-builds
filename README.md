@@ -50,11 +50,11 @@ Green means the day is done. One command per day, every day.
 | [Day 8: String, &str, and slices of text](day08/README.md) | slugify command | ~50 min | 🟧 Open since 2026-12-17 |
 | [Day 9: Lifetimes without fear](day09/README.md) | zero-copy pickers | ~45 min | 🟧 Open since 2026-12-17 |
 | [Day 10: Milestone: the text Toolbox](day10/README.md) | text Toolbox commands | ~55 min | 🟧 Open since 2026-12-17 |
-| Day 11: Structs: your own types | your own types | ~45 min | ⬜ Next blocks of five |
-| Day 12: Methods and associated functions | methods and associated functions | ~45 min | ⬜ Next blocks of five |
-| Day 13: Enums and pattern matching | enums and pattern matching | ~45 min | ⬜ Next blocks of five |
-| Day 14: Option and Result in depth | option and result in depth | ~45 min | ⬜ Next blocks of five |
-| Day 15: Milestone: a task manager core | a task manager core | ~45 min | ⬜ Next blocks of five |
+| [Day 11: Structs: your own types](day11/README.md) | your own types | ~45 min | 🟧 Open since 2026-12-17 |
+| [Day 12: Methods and associated functions](day12/README.md) | methods and associated functions | ~45 min | 🟧 Open since 2026-12-17 |
+| [Day 13: Enums and pattern matching](day13/README.md) | enums and pattern matching | ~50 min | 🟧 Open since 2026-12-17 |
+| [Day 14: Option and Result in depth](day14/README.md) | option and result in depth | ~50 min | 🟧 Open since 2026-12-17 |
+| [Day 15: Milestone: a task manager core](day15/README.md) | a task manager core | ~60 min | 🟧 Open since 2026-12-17 |
 | Day 16: Vec, HashMap, and iterators | vec, hashmap, and iterators | ~50 min | ⬜ Next blocks of five |
 | Day 17: Modules and project layout | modules and project layout | ~50 min | ⬜ Next blocks of five |
 | Day 18: Traits: shared behavior | shared behavior | ~50 min | ⬜ Next blocks of five |
@@ -80,14 +80,14 @@ Green means the day is done. One command per day, every day.
 
 ### Progress board
 
-🟧 open now, ⬜ coming in the next block. Days 11 to 30 publish in blocks of
+🟧 open now, ⬜ coming in the next block. Days 16 to 30 publish in blocks of
 five; the roadmap below is public so you can see exactly where this goes.
 
 | | | | | |
 |---|---|---|---|---|
 | [🟧 01](day01/README.md) | [🟧 02](day02/README.md) | [🟧 03](day03/README.md) | [🟧 04](day04/README.md) | [🟧 05](day05/README.md) |
 | [🟧 06](day06/README.md) | [🟧 07](day07/README.md) | [🟧 08](day08/README.md) | [🟧 09](day09/README.md) | [🟧 10](day10/README.md) |
-| ⬜ 11 | ⬜ 12 | ⬜ 13 | ⬜ 14 | ⬜ 15 |
+| [🟧 11](day11/README.md) | [🟧 12](day12/README.md) | [🟧 13](day13/README.md) | [🟧 14](day14/README.md) | [🟧 15](day15/README.md) |
 | ⬜ 16 | ⬜ 17 | ⬜ 18 | ⬜ 19 | ⬜ 20 |
 | ⬜ 21 | ⬜ 22 | ⬜ 23 | ⬜ 24 | ⬜ 25 |
 | ⬜ 26 | ⬜ 27 | ⬜ 28 | ⬜ 29 | ⬜ 30 |
@@ -112,11 +112,11 @@ five; the roadmap below is public so you can see exactly where this goes.
 
 **Days 11 to 15: Structs, enums, error handling**
 
-- [ ] Day 11: Structs: your own types, coming in the next block
-- [ ] Day 12: Methods and associated functions, coming in the next block
-- [ ] Day 13: Enums and pattern matching, coming in the next block
-- [ ] Day 14: Option and Result in depth, coming in the next block
-- [ ] Day 15: Milestone: a task manager core, coming in the next block
+- [x] [Day 11: Structs: your own types](day11/README.md), about 45 min
+- [x] [Day 12: Methods and associated functions](day12/README.md), about 45 min
+- [x] [Day 13: Enums and pattern matching](day13/README.md), about 50 min
+- [x] [Day 14: Option and Result in depth](day14/README.md), about 50 min
+- [x] [Day 15: Milestone: a task manager core](day15/README.md), about 60 min
 
 **Days 16 to 20: Collections, modules, testing**
 
