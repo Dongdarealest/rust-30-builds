@@ -1,0 +1,6 @@
+[package]
+name = "day27"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "Day 27 of rust-30-builds: Documentation and examples"

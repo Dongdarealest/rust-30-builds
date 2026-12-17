@@ -65,11 +65,11 @@ Green means the day is done. One command per day, every day.
 | [Day 23: Errors users can understand](day23/README.md) | friendly errors, real exit codes | ~55 min | 🟧 Open since 2026-12-17 |
 | [Day 24: CLI polish: help, flags, exit codes](day24/README.md) | help, flags, exit codes | ~55 min | 🟧 Open since 2026-12-17 |
 | [Day 25: Milestone: the Toolbox takes shape](day25/README.md) | working Toolbox core, end to end | ~55 min | 🟧 Open since 2026-12-17 |
-| Day 26: Testing strategy and CI | testing strategy and ci | ~60 min | ⬜ Next blocks of five |
-| Day 27: Documentation and examples | documentation and examples | ~60 min | ⬜ Next blocks of five |
-| Day 28: Packaging and release builds | packaging and release builds | ~60 min | ⬜ Next blocks of five |
-| Day 29: Publish your crate | publish your crate | ~60 min | ⬜ Next blocks of five |
-| Day 30: Milestone: ship Toolbox v1.0 | ship toolbox v1.0 | ~60 min | ⬜ Next blocks of five |
+| [Day 26: Testing strategy and CI](day26/README.md) | test levels and the CI gate | ~60 min | 🟧 Open since 2026-12-17 |
+| [Day 27: Documentation and examples](day27/README.md) | docs and examples that run | ~60 min | 🟧 Open since 2026-12-17 |
+| [Day 28: Packaging and release builds](day28/README.md) | release binary, semver, asset names | ~60 min | 🟧 Open since 2026-12-17 |
+| [Day 29: Publish your crate](day29/README.md) | crate metadata, dry-run verified | ~60 min | 🟧 Open since 2026-12-17 |
+| [Day 30: Milestone: ship Toolbox v1.0](day30/README.md) | Toolbox v1.0 shipped, one binary | ~60 min | 🟧 Open since 2026-12-17 |
 
 ### Who this is for
 
@@ -80,8 +80,8 @@ Green means the day is done. One command per day, every day.
 
 ### Progress board
 
-🟧 open now, ⬜ coming in the next block. Days 26 to 30 publish in blocks of
-five; the roadmap below is public so you can see exactly where this goes.
+🟧 All 30 days are open. The full course is here: Day 0 to Day 30,
+ending with a shipped Toolbox v1.0 binary.
 
 | | | | | |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ five; the roadmap below is public so you can see exactly where this goes.
 | [🟧 11](day11/README.md) | [🟧 12](day12/README.md) | [🟧 13](day13/README.md) | [🟧 14](day14/README.md) | [🟧 15](day15/README.md) |
 | [🟧 16](day16/README.md) | [🟧 17](day17/README.md) | [🟧 18](day18/README.md) | [🟧 19](day19/README.md) | [🟧 20](day20/README.md) |
 | [🟧 21](day21/README.md) | [🟧 22](day22/README.md) | [🟧 23](day23/README.md) | [🟧 24](day24/README.md) | [🟧 25](day25/README.md) |
-| ⬜ 26 | ⬜ 27 | ⬜ 28 | ⬜ 29 | ⬜ 30 |
+| [🟧 26](day26/README.md) | [🟧 27](day27/README.md) | [🟧 28](day28/README.md) | [🟧 29](day29/README.md) | [🟧 30](day30/README.md) |
 
 ### Roadmap, 30 days
 
@@ -136,11 +136,11 @@ five; the roadmap below is public so you can see exactly where this goes.
 
 **Days 26 to 30: Polish and release**
 
-- [ ] Day 26: Testing strategy and CI, coming in the next block
-- [ ] Day 27: Documentation and examples, coming in the next block
-- [ ] Day 28: Packaging and release builds, coming in the next block
-- [ ] Day 29: Publish your crate, coming in the next block
-- [ ] Day 30: Milestone: ship Toolbox v1.0, coming in the next block
+- [x] [Day 26: Testing strategy and CI](day26/README.md), about 60 min
+- [x] [Day 27: Documentation and examples](day27/README.md), about 60 min
+- [x] [Day 28: Packaging and release builds](day28/README.md), about 60 min
+- [x] [Day 29: Publish your crate](day29/README.md), about 60 min
+- [x] [Day 30: Milestone: ship Toolbox v1.0](day30/README.md), about 60 min
 
 Tick days off in your fork: each checkbox above is your progress tracker.
 
@@ -252,7 +252,7 @@ ngày. Mỗi ngày một lệnh duy nhất.
 
 ### Bảng tiến độ
 
-🟧 đã mở, ⬜ sắp ra theo khối 5 ngày. Lộ trình đầy đủ ở phần English phía
+🟧 Cả 30 ngày đã mở, trọn khóa Day 0 tới Day 30. Lộ trình đầy đủ ở phần English phía
 trên, mỗi ô vuông là một ngày, bấm vào học ngay. Đánh dấu ngày đã xong
 bằng hộp kiểm trong fork của bạn.
 

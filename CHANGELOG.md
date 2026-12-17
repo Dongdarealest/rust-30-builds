@@ -3,6 +3,19 @@
 All notable changes to 30 Builds. Format follows Keep a Changelog,
 versions follow the lesson blocks.
 
+## [1.0.0] - 2026-12-17
+
+### Added
+
+- Days 26 to 30: testing strategy and CI, documentation and
+  examples, packaging and release builds, publishing your crate,
+  with the ship Toolbox v1.0 milestone. The full 30 days are open.
+- Toolbox binary in `day30`: add, list, done, help, version, with
+  stats and markdown export exercises, installable with
+  `cargo install --path day30`.
+- After-30-days roadmap in `docs/after-30-days.md`.
+- Solutions for Days 26 to 30 on the `solutions` branch.
+
 ## [0.4.0] - 2026-12-17
 
 ### Added

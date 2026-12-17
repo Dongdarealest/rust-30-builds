@@ -101,3 +101,23 @@ version = "0.1.0"
 [[package]]
 name = "day25"
 version = "0.1.0"
+
+[[package]]
+name = "day26"
+version = "0.1.0"
+
+[[package]]
+name = "day27"
+version = "0.1.0"
+
+[[package]]
+name = "day28"
+version = "0.1.0"
+
+[[package]]
+name = "day29"
+version = "0.1.0"
+
+[[package]]
+name = "day30"
+version = "0.1.0"
