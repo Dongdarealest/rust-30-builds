@@ -3,6 +3,14 @@
 All notable changes to 30 Builds. Format follows Keep a Changelog,
 versions follow the lesson blocks.
 
+## [0.3.0] - 2026-12-17
+
+### Added
+
+- Days 16 to 20: collections and iterators, modules, traits, generics,
+  with the tested library milestone.
+- Solutions for Days 16 to 20 on the `solutions` branch.
+
 ## [0.2.0] - 2026-12-17
 
 ### Added

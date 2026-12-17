@@ -66,6 +66,18 @@ Day 10, text Toolbox:
 [![30 Builds Day 10](https://img.shields.io/badge/30_Builds-Day_10_text_Toolbox-DE5D2A)](https://github.com/Dongdarealest/rust-30-builds)
 ```
 
+Day 15, task manager core:
+
+```markdown
+[![30 Builds Day 15](https://img.shields.io/badge/30_Builds-Day_15_task_manager_core-DE5D2A)](https://github.com/Dongdarealest/rust-30-builds)
+```
+
+Day 20, tested library:
+
+```markdown
+[![30 Builds Day 20](https://img.shields.io/badge/30_Builds-Day_20_tested_library-DE5D2A)](https://github.com/Dongdarealest/rust-30-builds)
+```
+
 Day 30, Toolbox v1.0 shipped:
 
 ```markdown
